@@ -1,5 +1,9 @@
 Codenamed The Twisting Haunt based off of the RPG concept we had, this project seeks to create a combat system meant to be implemented into a larger game system, with a text-based RPG game being the primary target.
 
+
+
+***
+
 Completed Tasks:
 
 -(Completed)Implement a battlesim where all entities are controlled by a player or players for testing the structure
@@ -18,29 +22,36 @@ Completed Tasks:
 
 -(Completed)Implement a basic DB to store masterlists
 
+
+***
+
 Current Goals:
 
 -Documentation, especially with commonly used interfacing methods
 
 -Implement an advanced client to play a short game using the combat project
 
--Subtasks:
+    -Subtasks:
+>
+>   -Testing/Debugging
+>
+>   -Map implentation
+>
+>   -Usables can be used outside of combat
+>
+>   -Save/Load game functional
+>
+>   -Loading GameData from file to reduce DB connects and minimize loading time
+>   
+>   -Combat running through GUI
+>   
+>   -Triggers for combat upon room entry
+>   
+>   -GUI support for different hardware platforms
 
-  -Testing/Debugging
 
-  -Map implentation
-
-  -Usables can be used outside of combat
-
-  -Save/Load game functional
-
-  -Loading GameData from file to reduce DB connects and minimize loading time
-  
-  -Combat running through GUI
-  
-  -Triggers for combat upon room entry
-  
-  -GUI support for different hardware platforms
+***
+ 
 Future Iterations:
 
 -Implement other subclasses of Entity ie. creature, undead, humaniod, etc
@@ -74,3 +85,4 @@ Future Iterations:
 -Structure follows MVC architecture more closely
 
 -Further division of game into organizational categories/packages
+***
