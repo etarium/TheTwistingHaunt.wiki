@@ -1,28 +1,5 @@
 Codenamed The Twisting Haunt based off of the RPG concept we had, this project seeks to create a combat system meant to be implemented into a larger game system, with a text-based RPG game being the primary target.
 
-
-
-***
-
-Completed Tasks:
-
--(Completed)Implement a battlesim where all entities are controlled by a player or players for testing the structure
-
--(Completed)Implement a basic client to test the classes
-
--(Completed)Implement consumable item objects to be used by entities capable of using them
-
--(Completed)Implement "special attack" objects to be contained in a list inside entity
-
--(Completed)Implement a "stupid" RNG ai to speed testing and enhance gameplay
-
--(Completed)Implement equipable item list for entities to enhance stats ie. armor, weapons
-
--(Completed)Implement an Player subclass of entity, implementing a unique PlayerADT
-
--(Completed)Implement a basic DB to store masterlists
-
-
 ***
 
 Current Goals:
@@ -56,7 +33,11 @@ Future Iterations:
 
 -Implement other subclasses of Entity ie. creature, undead, humaniod, etc
 
--Implement smarter ai specific to entity type and based off intelligence to give players a greater challenge
+-Smarter AI:
+
+    -Specific to entity type and based off intelligence to give players a greater challenge
+
+    -Allow other entities to use items, equipment, spec. attacks, etc.
 
 -Expanding Equipables to allow for dual-wielding, two-handed, and implementation of enitities with arms > 2
 
@@ -85,4 +66,25 @@ Future Iterations:
 -Structure follows MVC architecture more closely
 
 -Further division of game into organizational categories/packages
+***
+
+Completed Tasks:
+
+-(Completed)Implement a battlesim where all entities are controlled by a player or players for testing the structure
+
+-(Completed)Implement a basic client to test the classes
+
+-(Completed)Implement consumable item objects to be used by entities capable of using them
+
+-(Completed)Implement "special attack" objects to be contained in a list inside entity
+
+-(Completed)Implement a "stupid" RNG ai to speed testing and enhance gameplay
+
+-(Completed)Implement equipable item list for entities to enhance stats ie. armor, weapons
+
+-(Completed)Implement an Player subclass of entity, implementing a unique PlayerADT
+
+-(Completed)Implement a basic DB to store masterlists
+
+
 ***
