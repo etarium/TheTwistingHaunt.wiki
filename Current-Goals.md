@@ -6,7 +6,9 @@
      -Subtasks:
 > -Testing/Debugging
 >
-> -Map implentation
+> -Map implentation:
+> -     1. In-Window
+> -     2. Pop-up
 >
 > -Usables can be used outside of combat
 >
