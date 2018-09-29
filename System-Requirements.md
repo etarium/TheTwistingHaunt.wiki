@@ -1,3 +1,4 @@
+<p>This page was copied verbatim from the original specification document utilized for the course project. At this time it has not been updated to reflect our current goals for the project. The Current Goals on the Wiki and Projects tab can provide a better vision. -Emily</p>
 <h1>0.0 Game Overview</h1>
     <ol>
         <li>The program will verify a connection to a database. If the connection fails, the game will not open.</li>
